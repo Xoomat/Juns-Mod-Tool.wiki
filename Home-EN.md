@@ -18,12 +18,12 @@ This documentation is for regular users who want to create, edit, and pack mods 
 
 ## Wiki Sections
 
-- [Installation and First Launch](./Installation-and-First-Launch-EN.md)
-- [Creating a Mod](./Creating-a-Mod-EN.md)
-- [Editing Mods](./Editing-Mods-EN.md)
-- [Packing and File Structure](./Packing-and-Files-EN.md)
-- [Settings and Languages](./Settings-and-Languages-EN.md)
-- [FAQ](./FAQ-EN.md)
+- [Installation and First Launch](./Installation-and-First-Launch-EN)
+- [Creating a Mod](./Creating-a-Mod-EN)
+- [Editing Mods](./Editing-Mods-EN)
+- [Packing and File Structure](./Packing-and-Files-EN)
+- [Settings and Languages](./Settings-and-Languages-EN)
+- [FAQ](./FAQ-EN)
 
 ## Quick Start
 
