@@ -18,12 +18,12 @@
 
 ## Разделы Wiki
 
-- [Установка и первый запуск](./Installation-and-First-Launch.md)
-- [Создание мода](./Creating-a-Mod.md)
-- [Редактирование модов](./Editing-Mods.md)
-- [Упаковка и структура файлов](./Packing-and-Files.md)
-- [Настройки и языки](./Settings-and-Languages.md)
-- [FAQ](./FAQ.md)
+- [Установка и первый запуск](./Installation-and-First-Launch-RU)
+- [Создание мода](./Creating-a-Mod-RU)
+- [Редактирование модов](./Editing-Mods-RU)
+- [Упаковка и структура файлов](./Packing-and-Files-RU)
+- [Настройки и языки](./Settings-and-Languages-RU)
+- [FAQ](./FAQ-RU)
 
 ## Быстрый старт
 
