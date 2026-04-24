@@ -1,6 +1,6 @@
 # Installation and First Launch
 
-[Back to Home](./Home-EN.md)
+[Back to Home](./Home-EN)
 
 ## What you need
 
