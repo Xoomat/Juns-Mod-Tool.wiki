@@ -1,6 +1,6 @@
 # Editing Mods
 
-[Back to Home](./Home_EN.md)
+[Back to Home](./Home-EN.md)
 
 ## Main sections
 
