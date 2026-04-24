@@ -1,6 +1,6 @@
 # Creating a Mod
 
-[Back to Home](./Home-EN.md)
+[Back to Home](./Home-EN)
 
 ## How to create a new mod
 
