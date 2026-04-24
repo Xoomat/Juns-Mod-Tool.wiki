@@ -1,6 +1,6 @@
 # FAQ
 
-[Back to Home](./Home.md)
+[Back to Home](./Home-EN.md)
 
 ## Where is the final mod archive
 
