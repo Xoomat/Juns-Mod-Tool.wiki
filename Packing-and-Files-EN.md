@@ -1,6 +1,6 @@
 # Packing and File Structure
 
-[Back to Home](./Home-EN.md)
+[Back to Home](./Home-EN)
 
 ## Where the IDE stores mods
 
