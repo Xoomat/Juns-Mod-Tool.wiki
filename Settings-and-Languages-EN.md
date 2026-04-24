@@ -1,6 +1,6 @@
 # Settings and Languages
 
-[Back to Home](./Home-EN.md)
+[Back to Home](./Home-EN)
 
 ## Where to open settings
 
